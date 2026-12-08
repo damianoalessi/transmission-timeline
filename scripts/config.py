@@ -34,8 +34,8 @@ SHEET_NAMES = {
     '2022_projects': 'Trans.Projects',
     '2024_invest': 'Trans.Investments',
     '2024_projects': 'Trans.Projects',
-    '2026_invest': 'Transmission Investments',
-    '2026_projects': 'Transmission Projects',
+    '2026_invest': 'Trans.Investments',
+    '2026_projects': 'Trans.Projects',
 }
 
 
@@ -56,6 +56,6 @@ SKIP_ROWS = {
     '2022_projects': 1,
     '2024_invest': 1,
     '2024_projects': 1,
-    '2026_invest': 3,
-    '2026_projects': 3,
+    '2026_invest': 1,
+    '2026_projects': 1,
 }
