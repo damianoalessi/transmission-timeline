@@ -295,21 +295,29 @@
     },
     "2026_projects": {
         "Project ID": "Project_ID",
-        "Name": "Project_Name",
-        "Description": "Project_Description",
-        "Project promoters": "Project_Promoter",
-        "New or upgrade": "Project_type [New-Upgrade]",
-        "Project category": "Project_Category",
-        "Cross-border or internal": "Project_Is_cross_border",
+        "Project Name": "Project_Name",
+        "Description of the project": "Project_Description",
+        "Promoters": "Project_Promoter",
+        "Country": "Project_Country",
+        "Commissioning Year estimated by the promoter": "Project_Commissioning_Year",
         "Status": "Project_Status",
-        "Commissioning year": "Project_Commissioning_Year"
+        "Is the project cross-border?": "Project_Is_cross_border",
+        "Is the project internal?": "Project_Is_internal",
+        "Type of project - Is it an upgrade of existing infrastructure?": "Project_type [New-Upgrade]",
+        "Inclusion in previous TYNDPs": "Project_Inclusion_in_previous_TYNDPs",
+        "Where can one find more information on the project? (ex: project website url)": "Project_Website_URL",
+        "Border": "Project_Border",
+        "Transfer capacity increase A-B (MW)": "Project_Transfer_capacity_increase A-B (MW)",
+        "Transfer capacity increase B-A (MW)": "Project_Transfer_capacity_increase B-A (MW)"
     },
     "2026_invest": {
-        "Investment ID": "Inv_index",
+        "Investment number": "Inv_index",
         "Investment Name": "Inv_Name",
+        "This investment belongs to project number\u2026": "Project_ID",
         "Description of the investment": "Inv_Description",
-        "Commissioning month and year foreseen by the project promoter(s)": "Inv_Commissioning_Year",
+        "Commissioning Year": "Inv_Commissioning_Year",
         "Status": "Inv_Status",
-        "Project ID": "Project_ID"
+        "Is Main Investment(s)": "Inv_Is_main_investment",
+        "Type of Element": "Inv_Element type"
     }
 }
