@@ -20,7 +20,7 @@ The pipeline runs in four blocks:
 | **Survival models** | `AZ_R_Cox Model.R` | R | Multi-state Cox model, PH diagnostics, Fine-Gray cumulative incidence functions |
 | **Figures** | `G_1` – `G_4` | Python | Publication figures |
 
-Headline results: an expected **14.1 years** (95% CI 13.1–15.2) from Consideration to commissioning, of which only 3.8 years are physical construction; a cumulative success probability of **12.2%**; **55%** of investments delayed by an average of 4.7 years; and **441 of 984** tracked investments cancelled or withdrawn.
+Headline results: an expected **14.1 years** (95% CI 13.1–15.2) from Consideration to commissioning, of which only 3.8 years are physical construction; a cumulative success probability of **13%**; **55%** of investments delayed by an average of 4.7 years; and **441 of 984** tracked investments cancelled or withdrawn.
 
 **Looking for the data?** The final harmonised dataset is in [`Data/Harmonised_dataset/`](Data/Harmonised_dataset/), in open CSV format: an investment × TYNDP-edition panel with the variables as reported in each edition, an investment-level file with the attributes derived in this study, the transition spells used in the survival models, and a codebook describing every variable. See the [README](Data/Harmonised_dataset/README.md) in that folder.
 
