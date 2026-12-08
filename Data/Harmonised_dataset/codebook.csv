@@ -1,0 +1,77 @@
+file,variable,pipeline_name,description,unit_or_values,origin,produced_by
+TYNDP_transmission_investments_2010-2026_panel.csv,inv_index,Inv_index,Investment identifier (TYNDP investment index from 2014; earlier editions linked to it),integer,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,tyndp_edition,,TYNDP edition (report year); 2013 and 2015 are the monitoring updates,"2010, 2012, 2013, 2014, 2015, 2016, 2018, 2020, 2022, 2024, 2026",reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,reported,Inv_Is_Present,"1 if the investment is listed in this edition; 0 for the row after its last appearance, which carries only the outcome inferred in this study",0/1,derived,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,status_code,Inv_Status,"Lifecycle status, harmonised to an ordinal scale. In rows with reported = 0 it is the inferred outcome","1 = Under consideration; 2 = Planned, not yet permitting; 3 = Design & permitting; 4 = Under construction; 5 = Commissioned; 6 = Cancelled",reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,status_label,,Label of status_code,text,derived,notebook 09
+TYNDP_transmission_investments_2010-2026_panel.csv,progress,Inv_Progress,"Evolution compared with the previous edition, as reported (e.g. Investment on time, Delayed, Rescheduled). In rows with reported = 0: inferred outcome",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,progress_explanation,Inv_Progress Driver,"Promoter's explanation of the evolution, as reported",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,commissioning_year,Inv_Commissioning_Year_Standardized,Expected commissioning year: latest plausible year (2000–2060) found in the reported field,year,derived,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,commissioning_year_reported,Inv_Commissioning_Year,Expected commissioning date as reported (free text),text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,project_id,Project_ID,Project identifier in this edition,text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,project_name,Project_Name,Project name in this edition,text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,investment_code,Inv_index,Investment code used in this edition (2012–2013 use their own numbering; from 2014 it equals inv_index),text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,investment_name,Inv_Name,Investment name in this edition,text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,description,Inv_Description,Technical description in this edition,text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,promoter,Project_Promoter,Promoter(s),text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,pci_number,Project_PCI_number,"Project of Common Interest number, if any",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,main_investment,Inv_Is_main_investment,1 if flagged as the main investment of the project (2020–2024 editions),0/1,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,cross_border,Project_Is_cross_border,1 if the project is flagged as cross-border in this edition,0/1,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,substation_from,Inv_Substation From,"First connection node, as reported",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,substation_to,Inv_Substation To,"Second connection node, as reported",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,element_type,Inv_Element type,"Type of element (e.g. overhead line, substation), harmonised across editions",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,technology,Inv_Technology[AC/DC],Transmission technology,AC / DC,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,capacity_mw,Inv_Capacity [MW],Transfer capacity,MW,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,voltage_kv,Inv_Voltage [kV],Voltage level,kV,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,line_length_km,Inv_Line length [km],Line length,km,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,investment_type,Inv_type [New-Upgrade],"New or upgrade, investment level (2016 edition)",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_panel.csv,project_type,Project_type [New-Upgrade],"New or upgrade, project level (2020–2026 editions)",text,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_investments.csv,inv_index,Inv_index,Investment identifier (key shared by all files),integer,reported,notebook 03
+TYNDP_transmission_investments_2010-2026_investments.csv,project_id,Project_ID,"Project identifier, if the same in every edition (2014–2026)",integer,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,project_name,Project_Name,"Project name, most recent reported value",text,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,description,Inv_Description,"Technical description, most recent reported value",text,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,first_edition,Inv_First_year_present,First TYNDP edition listing the investment,year,derived,notebook 03
+TYNDP_transmission_investments_2010-2026_investments.csv,last_edition,Inv_Last_year_present,Last TYNDP edition listing the investment,year,derived,notebook 03
+TYNDP_transmission_investments_2010-2026_investments.csv,editions,Inv_Years_present,TYNDP editions listing the investment,years separated by ;,derived,notebook 03
+TYNDP_transmission_investments_2010-2026_investments.csv,first_reported_commissioning_year,Inv_first_reported_commissioning_year,Expected commissioning year in the first edition,year,derived,notebook 04
+TYNDP_transmission_investments_2010-2026_investments.csv,last_reported_commissioning_year,Inv_last_reported_commissioning_year,Expected commissioning year in the last edition,year,derived,notebook 04
+TYNDP_transmission_investments_2010-2026_investments.csv,duration_years,duration,"Naive duration: last reported commissioning year minus first edition (descriptive; biased by truncation and censoring, see A_1)",years,derived,notebook 04
+TYNDP_transmission_investments_2010-2026_investments.csv,delay_years,delay,Naive delay: last minus first reported commissioning year,years,derived,notebook 04
+TYNDP_transmission_investments_2010-2026_investments.csv,final_outcome,Investment Conclusion,"Final outcome: reported, or inferred when the investment leaves the TYNDP (Commissioned if the expected commissioning year is not later than the next edition, otherwise Cancelled)",Commissioned / Cancelled / Ongoing,derived,notebook 03
+TYNDP_transmission_investments_2010-2026_investments.csv,countries_iso3,Project_Country_ISO3,Countries of the project,ISO3 codes separated by ;,derived,notebook 05
+TYNDP_transmission_investments_2010-2026_investments.csv,n_countries,Project_N_Countries,Number of countries,integer,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,jurisdiction,Project_Jurisdiction,Cross-border or internal,Cross-border / Internal,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,region,Project_Region,"EU if all countries are in the EU-27, otherwise Extra-EU",EU / Extra-EU / Unknown,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,infrastructure_type,Infr_Type,New or upgrade,New / Upgrade,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,element_category,Inv_Element_Category,Element category,Cable/Line / Nodal Infrastructure / Other,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,environment,Inv_Environment,"Offshore if the element is a subsea or offshore asset, otherwise onshore",Onshore / Offshore,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,element_type,Inv_Element type,"Element type, most recent reported value (manually completed where missing, Dictionary/missing_data.json)",text,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,technology,Inv_Technology[AC/DC],"Transmission technology, most recent reported value (manually completed where missing)",AC / DC,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,capacity_mw,Inv_Capacity [MW],"Transfer capacity, most recent reported value (manually completed where missing)",MW,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,voltage_kv,Inv_Voltage [kV],"Voltage level, most recent reported value (manually completed where missing)",kV,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,line_length_km,Inv_Line length [km],"Line length, most recent reported value (manually completed where missing)",km,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_investments.csv,substation_from,Inv_Substation_From_Final,"First connection node, cleaned name",text,derived,notebook 05
+TYNDP_transmission_investments_2010-2026_investments.csv,substation_to,Inv_Substation_To_Final,"Second connection node, cleaned name",text,derived,notebook 05
+TYNDP_transmission_investments_2010-2026_investments.csv,from_lat,Inv_From_Lat,Latitude of the first node (geocoded; empty if not reliably located),WGS84 degrees,derived,notebook 06
+TYNDP_transmission_investments_2010-2026_investments.csv,from_lon,Inv_From_Lon,Longitude of the first node,WGS84 degrees,derived,notebook 06
+TYNDP_transmission_investments_2010-2026_investments.csv,to_lat,Inv_To_Lat,Latitude of the second node,WGS84 degrees,derived,notebook 06
+TYNDP_transmission_investments_2010-2026_investments.csv,to_lon,Inv_To_Lon,Longitude of the second node,WGS84 degrees,derived,notebook 06
+TYNDP_transmission_investments_2010-2026_spells.csv,Inv_index,Inv_index,Investment identifier (= inv_index in the other files),integer,reported,notebook 08
+TYNDP_transmission_investments_2010-2026_spells.csv,Duration,Duration,Time spent in the phase of origin (clock reset at each transition),years,derived,notebook 08
+TYNDP_transmission_investments_2010-2026_spells.csv,from,from,Phase of origin,"1 = Under consideration; 2 = Planned, not yet permitting; 3 = Design & permitting; 4 = Under construction; 5 = Commissioned; 6 = Cancelled",derived,notebook 08
+TYNDP_transmission_investments_2010-2026_spells.csv,to,to,Phase at the end of the spell,"1 = Under consideration; 2 = Planned, not yet permitting; 3 = Design & permitting; 4 = Under construction; 5 = Commissioned; 6 = Cancelled",derived,notebook 08
+TYNDP_transmission_investments_2010-2026_spells.csv,status,status,Spell outcome,0 = censored; 1 = advancement to the next phase; 2 = cancellation,derived,notebook 08
+TYNDP_transmission_investments_2010-2026_spells.csv,Inv_Line_Length_km,Inv_Line length [km],Line length,km,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Inv_Technology,Inv_Technology[AC/DC],Transmission technology,AC / DC,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Capacity_MW,Inv_Capacity [MW],Transfer capacity,MW,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Voltage_kV,Inv_Voltage [kV],Voltage level,kV,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Inv_Element.type,Inv_Element type,Element type,text,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Project_Country_ISO3,Project_Country_ISO3,Countries of the project,ISO3 codes separated by ;,derived,notebook 05
+TYNDP_transmission_investments_2010-2026_spells.csv,Project_N_Countries,Project_N_Countries,Number of countries,integer,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Project_Region,Project_Region,EU / Extra-EU,EU / Extra-EU / Unknown,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Project_Jurisdiction,Project_Jurisdiction,Cross-border or internal,Cross-border / Internal,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Infr_Type,Infr_Type,New or upgrade,New / Upgrade,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Inv_Element_Category,Inv_Element_Category,Element category,Cable/Line / Nodal Infrastructure,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Inv_Environment,Inv_Environment,Onshore or offshore,Onshore / Offshore,derived,notebook 07
+TYNDP_transmission_investments_2010-2026_spells.csv,Covid19,Covid19,1 if the spell overlaps 2022–2024,0/1,derived,notebook 08
+TYNDP_transmission_investments_2010-2026_spells.csv,NewDirective,NewDirective,1 if the spell starts in 2018 or later,0/1,derived,notebook 08
