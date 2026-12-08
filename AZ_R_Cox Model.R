@@ -15,6 +15,7 @@
 
 
 
+
 ###########################################################
 ##########       MASTER SCRIPT: COX MODEL        ##########
 ###########################################################
@@ -95,6 +96,9 @@ cox_ts_full <- coxph(
 model_summary <- as.data.frame(summary(cox_ts_full)$coefficients)
 model_summary$Variable <- rownames(model_summary)
 write.csv(model_summary, "Results/R_Cox_main_model_results.csv", row.names = FALSE)
+
+
+summary(cox_ts_full)$concordance
 
 
 ###########################################################
